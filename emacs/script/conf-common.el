@@ -19,6 +19,10 @@
   (spacemacs/set-leader-keys "o s" 'sdcv-search-pointer+)  ; 查词
   (spacemacs/set-leader-keys "o o" 'gptel-send))           ; 发送到 gptel
 
+(spacemacs/set-leader-keys "o s" 'sdcv-search-pointer+)  ; 查词
+(spacemacs/set-leader-keys "o o" 'gptel-send)           ; 发送到 gptel
+
+
 ;; ---- sdcv：过滤输出并复制到 kill-ring ----
 (with-eval-after-load 'sdcv
   (defun sdcv-filter (sdcv-string)
