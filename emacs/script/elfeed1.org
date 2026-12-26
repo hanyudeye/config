@@ -1,38 +1,24 @@
 * RSS 订阅                                                           :elfeed:
-** 个人博客
-*** https://mercurychong.blogspot.com/feeds/posts/default
-*** https://blog.goodboyboy.top/atom.xml
-*** https://blog.devtang.com/atom.xml
-*** https://hin.cool/atom.xml
-*** https://www.meizg.cn/feed
-*** https://fatesinger.com/feed
-*** https://laozhang.org/feed
-*** https://xiaozhou.net/atom.xml
 *** https://lutaonan.com/rss.xml
 *** https://guozh.net/feed
 ** 英文
-*** https://brianjdevries.com/feed.xml
-*** https://havn.blog/feed.xml
-*** https://gycouture.com/blogue/?feed=rss2
+# *** https://brianjdevries.com/feed.xml
+# *** https://havn.blog/feed.xml
+# *** https://gycouture.com/blogue/?feed=rss2
 *** https://paulrjohnson.net/blog/index.xml
-*** https://write.as/matt/feed
-*** https://yayu.net/feed
-*** https://so1o.xyz/feed.xml
-*** https://ramonjb.com/feed.xml
-
-** tech
-*** http://feeds.feedburner.com/ruanyifeng
+# *** https://write.as/matt/feed
+# *** https://yayu.net/feed
+# *** https://so1o.xyz/feed.xml
+# *** https://ramonjb.com/feed.xml
 # *** https://lobste.rs/rss
 # *** https://news.ycombinator.com/rss
 
 ** reddit
-# *** https://www.reddit.com/r/emacs/.rss
+*** https://www.reddit.com/r/emacs/.rss
 # *** https://www.reddit.com/r/python/.rss
 # *** https://www.reddit.com/r/all/top/.rss
 # *** https://www.reddit.com/r/technology/.rss
 
-** podcast
-*** http://www.ximalaya.com/album/9133819.xml
 ** [[https://blog.t9t.io/atom.xml][透明创业实验]]
 ** [[http://feeds.feedburner.com/ruanyifeng][阮一峰的网络日志]]
 ** [[http://coolshell.cn/feed][酷 壳 – CoolShell]]
@@ -1260,74 +1246,72 @@
 ** [[https://watermelonabc.top/atom.xml][Watermelonabc的Blog]]
 ** [[https://unixetc.com/index.xml][unixetc]]
 ** [[https://blog.0xd00.com/rss.xml][0xd00's blog]]
-** ios
-*** [[http://onevcat.com/atom.xml][OneV's Den]]
-*** [[https://feeds.feedburner.com/lzyy][Limboy 无网不剩]]
-*** [[http://blog.devtang.com/atom.xml][唐巧的技术博客]]
-*** [[https://blog.cnbang.net/feed/][bang's blog]]
-*** [[http://zhowkev.in/rss][Kevin Blog]]
-*** [[http://imtx.me/feed/latest/][I'm TualatriX]]
-*** [[http://blog.nswebfrog.com/feed/][webfrogs]]
-*** [[http://yulingtianxia.com/atom.xml][玉令天下的Blog]]
-*** [[http://tutuge.me/atom.xml][土土哥的技术Blog]]
-*** [[https://feeds.feedburner.com/ruanyifeng][阮一峰的网络日志]]
-*** [[https://coolshell.cn/feed][酷 壳 - CoolShell.cn]]
-*** [[http://mindhacks.cn/feed/][刘未鹏 Mind Hacks – 思维改变生活]]
-*** [[http://blog.codingnow.com/atom.xml][云风的 BLOG]]
-*** [[https://chriszheng.science/atom.xml][M-x Chris-An-Emacser]]
-*** [[http://songchunlin.net/cn/feed/][宋春林]]
-*** [[https://yushuangqi.com/index.xml][虞双齐爱折腾]]
-*** [[https://blog.lilydjwg.me/posts.rss][依云's Blog]]
-*** [[https://www.xiaohui.com/rss/][XiaoHui.com]]
-*** [[http://blog.caos.me/feed][Caos]]
-*** [[http://gigix.thoughtworkers.org/atom.xml][透明思考]]
-*** [[http://dbanotes.net/feed][DBA Notes]]
-*** [[https://hintsnet.com/pimgeek/feed/][思圆笔记 – 促成良性循环]]
-*** [[https://du.101.camp/atom.xml][DebugUself with DAMA ;-)]]
-*** [[https://blog.zoomquiet.io/feeds/all.atom.xml][/ 是也乎(￣▽￣) / ZoomQuiet.io]]
-*** [[https://www.barretlee.com/rss2.xml][小胡子哥的个人网站]]
-*** [[https://www.cnfeat.com/feed.xml][笨方法学写作]]
-*** [[https://greatdk.com/feed][王登科-DK博客 - 布洛芬爱好者]]
-*** [[https://linghao.io/feed.xml][Linghao's Blog]]
-*** [[https://blog.forecho.com/atom.xml][forecho 的独立博客]]
-*** [[https://lutaonan.com/rss.xml][Randy's Blog]]
-*** [[https://leovan.me/index.xml][范叶亮的博客 - Leo Van's Blog]]
-*** [[http://www.zmonster.me/atom.xml][ZMonster's Blog]]
-*** [[https://diygod.me/atom.xml][Hi, DIYgod]]
-*** [[https://blanboom.org/feed][Blanboom]]
-*** [[https://blog.ouorz.com/feed][TonyHe]]
-*** [[https://catcoding.me/atom.xml][程序员的喵]]
-*** [[http://gtdstudy.com/index.xml][学无止境]]
-*** [[https://taoshu.in/feed.xml][涛叔]]
-*** [[https://thiscute.world/index.xml][This Cute World]]
-*** [[https://ourai.ws/atom.xml][欧雷流]]
-*** [[https://www.xianmin.org/index.xml][贤民的博客]]
-*** [[https://www.physixfan.com/feed/][宇宙的心弦 - 细推物理须行乐 何用浮名绊此身]]
-*** [[http://www.ideobook.com/feed/][智识@IdeoBook™]]
-*** [[http://www.byvoid.com/blog/feed/][Beyond the Void]]
-*** [[http://blog.farmostwood.net/feed][木遥的窗子]]
-*** [[https://island.shaform.com/zh/index.xml][一座島 - 一座島，一個人，一個世界。]]
-*** [[https://blog.shuiba.co/feed][水八口记 • 记录当下赠与未来]]
-*** [[https://doyj.com/feed/][扫地老僧的Blog]]
-*** [[http://weiwuhui.com/feed][扯氮集 -- 上海魏武挥的Blog]]
-*** [[https://www.changhai.org/feed.xml][卢昌海个人主页]]
-*** [[https://www.yangzhiping.com/feed.xml][Home - 阳志平的网志]]
-*** [[http://mednoter.com/feed.xml][吕小荣]]
-*** [[https://blog.huangyang.me/feed][huangyang.me]]
-*** [[http://www.mrtoyy.com/index.php/feed/][MrToyy's Blog – 探赜索隐 勾深致远 厚德博学 经济匡时]]
-*** [[http://headsalon.org/feed][海德沙龙（HeadSalon）]]
-*** [[https://tumutanzi.com/feed][土木坛子]]
-*** [[https://www.runningcheese.com/feed][奔跑中的奶酪]]
-*** [[http://feeds.feedburner.com/yurii][乱象，印迹]]
-*** [[https://zhengziying.com/feed/][zhengziying.com]]
-*** [[http://www.huangjiwei.com/blog/?feed=rss2][孤岛客 - 几支无用笔，半打有心人。]]
-*** [[http://fz0512.com/feed][最好金龟换酒]]
-*** [[https://taiwan.chtsai.org/feed/][Taiwan 2.0 – 展望一個更美好的台灣]]
-*** [[http://huiris.com/feed/][Huiris's Blog]]
-*** [[http://www.wangpei.net/feed/][白板报]]
-*** [[http://www.bimuyu.com/blog/rss.xml][比目鱼博客：Bimuyu's Blog]]
-*** [[https://blog.elizen.me/feed][Elizen - 人间不值得]]
-*** [[https://type.cyhsu.xyz/feed/][Neverland – Wherefore art thou?]]
-*** [[http://yangqinyuan.com/feed.xml][杨钦元 - 博客]]
-*** [[ https://jarodise.com/feed/][Jarodise – 数字游民部落 – A Chinese Digital Nomad Blog]]
-*** [[ https://linlinzzo.top/feed/][林林杂语]]
+** [[http://onevcat.com/atom.xml][OneV's Den]]
+** [[https://feeds.feedburner.com/lzyy][Limboy 无网不剩]]
+** [[http://blog.devtang.com/atom.xml][唐巧的技术博客]]
+** [[https://blog.cnbang.net/feed/][bang's blog]]
+** [[http://zhowkev.in/rss][Kevin Blog]]
+** [[http://imtx.me/feed/latest/][I'm TualatriX]]
+** [[http://blog.nswebfrog.com/feed/][webfrogs]]
+** [[http://yulingtianxia.com/atom.xml][玉令天下的Blog]]
+** [[http://tutuge.me/atom.xml][土土哥的技术Blog]]
+** [[https://feeds.feedburner.com/ruanyifeng][阮一峰的网络日志]]
+** [[https://coolshell.cn/feed][酷 壳 - CoolShell.cn]]
+** [[http://mindhacks.cn/feed/][刘未鹏 Mind Hacks – 思维改变生活]]
+** [[http://blog.codingnow.com/atom.xml][云风的 BLOG]]
+** [[https://chriszheng.science/atom.xml][M-x Chris-An-Emacser]]
+** [[http://songchunlin.net/cn/feed/][宋春林]]
+** [[https://yushuangqi.com/index.xml][虞双齐爱折腾]]
+** [[https://blog.lilydjwg.me/posts.rss][依云's Blog]]
+** [[https://www.xiaohui.com/rss/][XiaoHui.com]]
+** [[http://blog.caos.me/feed][Caos]]
+** [[http://gigix.thoughtworkers.org/atom.xml][透明思考]]
+** [[http://dbanotes.net/feed][DBA Notes]]
+** [[https://hintsnet.com/pimgeek/feed/][思圆笔记 – 促成良性循环]]
+** [[https://du.101.camp/atom.xml][DebugUself with DAMA ;-)]]
+** [[https://blog.zoomquiet.io/feeds/all.atom.xml][/ 是也乎(￣▽￣) / ZoomQuiet.io]]
+** [[https://www.barretlee.com/rss2.xml][小胡子哥的个人网站]]
+** [[https://www.cnfeat.com/feed.xml][笨方法学写作]]
+** [[https://greatdk.com/feed][王登科-DK博客 - 布洛芬爱好者]]
+** [[https://linghao.io/feed.xml][Linghao's Blog]]
+** [[https://blog.forecho.com/atom.xml][forecho 的独立博客]]
+** [[https://leovan.me/index.xml][范叶亮的博客 - Leo Van's Blog]]
+** [[http://www.zmonster.me/atom.xml][ZMonster's Blog]]
+** [[https://diygod.me/atom.xml][Hi, DIYgod]]
+** [[https://blanboom.org/feed][Blanboom]]
+** [[https://blog.ouorz.com/feed][TonyHe]]
+** [[https://catcoding.me/atom.xml][程序员的喵]]
+** [[http://gtdstudy.com/index.xml][学无止境]]
+** [[https://taoshu.in/feed.xml][涛叔]]
+** [[https://thiscute.world/index.xml][This Cute World]]
+** [[https://ourai.ws/atom.xml][欧雷流]]
+** [[https://www.xianmin.org/index.xml][贤民的博客]]
+** [[https://www.physixfan.com/feed/][宇宙的心弦 - 细推物理须行乐 何用浮名绊此身]]
+** [[http://www.ideobook.com/feed/][智识@IdeoBook™]]
+** [[http://www.byvoid.com/blog/feed/][Beyond the Void]]
+** [[http://blog.farmostwood.net/feed][木遥的窗子]]
+** [[https://island.shaform.com/zh/index.xml][一座島 - 一座島，一個人，一個世界。]]
+** [[https://blog.shuiba.co/feed][水八口记 • 记录当下赠与未来]]
+** [[https://doyj.com/feed/][扫地老僧的Blog]]
+** [[http://weiwuhui.com/feed][扯氮集 -- 上海魏武挥的Blog]]
+** [[https://www.changhai.org/feed.xml][卢昌海个人主页]]
+** [[https://www.yangzhiping.com/feed.xml][Home - 阳志平的网志]]
+** [[http://mednoter.com/feed.xml][吕小荣]]
+** [[https://blog.huangyang.me/feed][huangyang.me]]
+** [[http://www.mrtoyy.com/index.php/feed/][MrToyy's Blog – 探赜索隐 勾深致远 厚德博学 经济匡时]]
+** [[http://headsalon.org/feed][海德沙龙（HeadSalon）]]
+** [[https://tumutanzi.com/feed][土木坛子]]
+** [[https://www.runningcheese.com/feed][奔跑中的奶酪]]
+** [[http://feeds.feedburner.com/yurii][乱象，印迹]]
+** [[https://zhengziying.com/feed/][zhengziying.com]]
+** [[http://www.huangjiwei.com/blog/?feed=rss2][孤岛客 - 几支无用笔，半打有心人。]]
+** [[http://fz0512.com/feed][最好金龟换酒]]
+** [[https://taiwan.chtsai.org/feed/][Taiwan 2.0 – 展望一個更美好的台灣]]
+** [[http://huiris.com/feed/][Huiris's Blog]]
+** [[http://www.wangpei.net/feed/][白板报]]
+** [[http://www.bimuyu.com/blog/rss.xml][比目鱼博客：Bimuyu's Blog]]
+** [[https://blog.elizen.me/feed][Elizen - 人间不值得]]
+** [[https://type.cyhsu.xyz/feed/][Neverland – Wherefore art thou?]]
+** [[http://yangqinyuan.com/feed.xml][杨钦元 - 博客]]
+** [[ https://jarodise.com/feed/][Jarodise – 数字游民部落 – A Chinese Digital Nomad Blog]]
+** [[ https://linlinzzo.top/feed/][林林杂语]]
