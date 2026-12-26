@@ -1,24 +1,24 @@
 * RSS 订阅                                                           :elfeed:
 ** 个人博客
-*** https://mercurychong.blogspot.com/feeds/posts/default
-*** https://blog.goodboyboy.top/atom.xml
-*** https://blog.devtang.com/atom.xml
-*** https://hin.cool/atom.xml
-*** https://www.meizg.cn/feed
-*** https://fatesinger.com/feed
-*** https://laozhang.org/feed
-*** https://xiaozhou.net/atom.xml
+# *** https://mercurychong.blogspot.com/feeds/posts/default
+# *** https://blog.goodboyboy.top/atom.xml
+# *** https://blog.devtang.com/atom.xml
+# *** https://hin.cool/atom.xml
+# *** https://www.meizg.cn/feed
+# *** https://fatesinger.com/feed
+# *** https://laozhang.org/feed
+# *** https://xiaozhou.net/atom.xml
 *** https://lutaonan.com/rss.xml
 *** https://guozh.net/feed
 ** 英文
-*** https://brianjdevries.com/feed.xml
-*** https://havn.blog/feed.xml
-*** https://gycouture.com/blogue/?feed=rss2
+# *** https://brianjdevries.com/feed.xml
+# *** https://havn.blog/feed.xml
+# *** https://gycouture.com/blogue/?feed=rss2
 *** https://paulrjohnson.net/blog/index.xml
-*** https://write.as/matt/feed
-*** https://yayu.net/feed
-*** https://so1o.xyz/feed.xml
-*** https://ramonjb.com/feed.xml
+# *** https://write.as/matt/feed
+# *** https://yayu.net/feed
+# *** https://so1o.xyz/feed.xml
+# *** https://ramonjb.com/feed.xml
 
 ** tech
 *** http://feeds.feedburner.com/ruanyifeng
@@ -32,4 +32,4 @@
 # *** https://www.reddit.com/r/technology/.rss
 
 ** podcast
-*** http://www.ximalaya.com/album/9133819.xml
+# *** http://www.ximalaya.com/album/9133819.xml

@@ -8,7 +8,13 @@
 ;; ---- Evil 逃逸键 ----
 (setq-default
  evil-escape-key-sequence "kj"
- evil-escape-delay 0.5)
+ evil-escape-delay 0.5
+ )
+
+;; (const :tag "popup" popup-tip)
+;; (const :tag "showtip" showtip)
+;; (const :tag "tooltip" tooltip-show)
+
 
 ;; ---- 全局快捷键 ----
 ;; C-d 打开 treemacs
@@ -18,6 +24,10 @@
 (with-eval-after-load 'spacemacs
   (spacemacs/set-leader-keys "o s" 'sdcv-search-pointer+)  ; 查词
   (spacemacs/set-leader-keys "o o" 'gptel-send))           ; 发送到 gptel
+
+
+(spacemacs/set-leader-keys "o s" 'sdcv-search-pointer+)  ; 查词
+(spacemacs/set-leader-keys "o o" 'gptel-send)           ; 发送到 gptel
 
 ;; ---- sdcv：过滤输出并复制到 kill-ring ----
 (with-eval-after-load 'sdcv
